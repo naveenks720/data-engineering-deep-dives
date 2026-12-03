@@ -5,12 +5,11 @@ Notes on data engineering with **Databricks**: core concepts, performance tuning
 
 ## Part 1: Concepts
 _Architecture breakdowns, frameworks and proof-of-concept notes._
- * [Chapter 1 - Delta Lake and the Small Files Problem](./01.%20Delta%20Lake%20and%20Small%20Files/)
- * [Chapter 2 - Medallion Architecture](./02.%20Medallion%20Architecture/)
+ * [Chapter 1 - Medallion Architecture](./01.%20Medallion%20Architecture/)
 
 ## Part 2: Performance Tuning
 _Query optimization, shuffle/skew fixes, memory tuning and benchmarks._
- * Coming soon
+ * [Chapter 2 - Delta Lake and the Small Files Problem](./02.%20Delta%20Lake%20and%20Small%20Files/)
 
 ## Part 3: Production Incidents
 _Sanitized root-cause analyses, edge cases and failure recoveries._

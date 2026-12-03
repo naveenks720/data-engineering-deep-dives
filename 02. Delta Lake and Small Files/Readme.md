@@ -1,4 +1,4 @@
-# Chapter 1: Delta Lake and the Small Files Problem
+# Chapter 2: Delta Lake and the Small Files Problem
 
 ## Introduction
 Almost every table you create in Databricks is a **Delta table**. Understanding how Delta stores data explains one of the most common reasons pipelines and dashboards get slower over time: **the small files problem**.

@@ -1,4 +1,4 @@
-# Chapter 2: Medallion Architecture
+# Chapter 1: Medallion Architecture
 
 ## Introduction
 The **medallion architecture** is the most common way to organize data in a lakehouse. Data moves through three layers, **Bronze → Silver → Gold**, and gets cleaner and more useful at each step.
