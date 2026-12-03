@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 300" font-family="Segoe UI, Helvetica, Arial, sans-serif">
+  <rect width="640" height="300" fill="#ffffff"/>
+  <text x="320" y="30" text-anchor="middle" font-size="18" font-weight="600" fill="#1f2937">Anatomy of a Delta table: sales.orders/</text>
+
+  <!-- transaction log -->
+  <rect x="30" y="55" width="260" height="215" rx="10" fill="#eef2ff" stroke="#6366f1" stroke-width="2"/>
+  <text x="160" y="82" text-anchor="middle" font-size="15" font-weight="600" fill="#3730a3">_delta_log/  (transaction log)</text>
+  <g font-size="13" fill="#1f2937">
+    <rect x="50" y="98" width="220" height="32" rx="6" fill="#ffffff" stroke="#a5b4fc"/>
+    <text x="62" y="119">000.json  add file A, B</text>
+    <rect x="50" y="138" width="220" height="32" rx="6" fill="#ffffff" stroke="#a5b4fc"/>
+    <text x="62" y="159">001.json  add file C</text>
+    <rect x="50" y="178" width="220" height="32" rx="6" fill="#ffffff" stroke="#a5b4fc"/>
+    <text x="62" y="199">002.json  remove B, add D</text>
+  </g>
+  <text x="160" y="240" text-anchor="middle" font-size="12" fill="#4b5563">every write = one new commit</text>
+  <text x="160" y="257" text-anchor="middle" font-size="12" fill="#4b5563">→ ACID + time travel</text>
+
+  <!-- data files -->
+  <rect x="350" y="55" width="260" height="215" rx="10" fill="#ecfdf5" stroke="#10b981" stroke-width="2"/>
+  <text x="480" y="82" text-anchor="middle" font-size="15" font-weight="600" fill="#065f46">Parquet data files</text>
+  <g font-size="13" fill="#1f2937">
+    <rect x="370" y="98" width="100" height="40" rx="6" fill="#ffffff" stroke="#6ee7b7"/><text x="420" y="123" text-anchor="middle">A.parquet</text>
+    <rect x="490" y="98" width="100" height="40" rx="6" fill="#f3f4f6" stroke="#d1d5db" stroke-dasharray="4 3"/><text x="540" y="123" text-anchor="middle" fill="#9ca3af">B.parquet</text>
+    <rect x="370" y="150" width="100" height="40" rx="6" fill="#ffffff" stroke="#6ee7b7"/><text x="420" y="175" text-anchor="middle">C.parquet</text>
+    <rect x="490" y="150" width="100" height="40" rx="6" fill="#ffffff" stroke="#6ee7b7"/><text x="540" y="175" text-anchor="middle">D.parquet</text>
+  </g>
+  <text x="480" y="225" text-anchor="middle" font-size="12" fill="#4b5563">current table = A + C + D</text>
+  <text x="480" y="242" text-anchor="middle" font-size="12" fill="#4b5563">B is kept for time travel until VACUUM</text>
+
+  <line x1="290" y1="160" x2="348" y2="160" stroke="#6b7280" stroke-width="2" marker-end="url(#arrow)"/>
+  <defs><marker id="arrow" markerWidth="10" markerHeight="10" refX="8" refY="5" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#6b7280"/></marker></defs>
+</svg>

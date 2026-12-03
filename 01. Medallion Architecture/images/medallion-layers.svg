@@ -1,0 +1,57 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 700 320" font-family="Segoe UI, Helvetica, Arial, sans-serif">
+  <rect width="700" height="320" fill="#ffffff"/>
+  <defs><marker id="arrow" markerWidth="10" markerHeight="10" refX="8" refY="5" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#6b7280"/></marker></defs>
+  <text x="350" y="28" text-anchor="middle" font-size="17" font-weight="600" fill="#1f2937">Medallion architecture: Bronze → Silver → Gold</text>
+
+  <!-- sources -->
+  <g font-size="12" fill="#1f2937">
+    <rect x="15" y="70" width="95" height="32" rx="6" fill="#f3f4f6" stroke="#9ca3af"/><text x="62" y="91" text-anchor="middle">POS (CSV)</text>
+    <rect x="15" y="112" width="95" height="32" rx="6" fill="#f3f4f6" stroke="#9ca3af"/><text x="62" y="133" text-anchor="middle">Website</text>
+    <rect x="15" y="154" width="95" height="32" rx="6" fill="#f3f4f6" stroke="#9ca3af"/><text x="62" y="175" text-anchor="middle">CRM</text>
+  </g>
+  <line x1="112" y1="128" x2="138" y2="128" stroke="#6b7280" stroke-width="2" marker-end="url(#arrow)"/>
+
+  <!-- bronze -->
+  <rect x="142" y="55" width="160" height="150" rx="10" fill="#fdf3e7" stroke="#c2793a" stroke-width="2"/>
+  <text x="222" y="82" text-anchor="middle" font-size="15" font-weight="700" fill="#8a4a16">🥉 Bronze</text>
+  <g font-size="12" fill="#374151" text-anchor="middle">
+    <text x="222" y="106">raw, as received</text>
+    <text x="222" y="124">append-only</text>
+    <text x="222" y="142">+ _ingested_at, _source</text>
+    <text x="222" y="170" font-style="italic" fill="#6b7280">"what did we get?"</text>
+  </g>
+  <line x1="304" y1="128" x2="330" y2="128" stroke="#6b7280" stroke-width="2" marker-end="url(#arrow)"/>
+
+  <!-- silver -->
+  <rect x="334" y="55" width="160" height="150" rx="10" fill="#f1f5f9" stroke="#64748b" stroke-width="2"/>
+  <text x="414" y="82" text-anchor="middle" font-size="15" font-weight="700" fill="#334155">🥈 Silver</text>
+  <g font-size="12" fill="#374151" text-anchor="middle">
+    <text x="414" y="106">cleaned, typed</text>
+    <text x="414" y="124">deduplicated, joined</text>
+    <text x="414" y="142">one row = one entity</text>
+    <text x="414" y="170" font-style="italic" fill="#6b7280">"what is true?"</text>
+  </g>
+  <line x1="496" y1="128" x2="522" y2="128" stroke="#6b7280" stroke-width="2" marker-end="url(#arrow)"/>
+
+  <!-- gold -->
+  <rect x="526" y="55" width="160" height="150" rx="10" fill="#fefce8" stroke="#ca8a04" stroke-width="2"/>
+  <text x="606" y="82" text-anchor="middle" font-size="15" font-weight="700" fill="#854d0e">🥇 Gold</text>
+  <g font-size="12" fill="#374151" text-anchor="middle">
+    <text x="606" y="106">aggregated</text>
+    <text x="606" y="124">business-ready</text>
+    <text x="606" y="142">per use case</text>
+    <text x="606" y="170" font-style="italic" fill="#6b7280">"what do we report?"</text>
+  </g>
+
+  <!-- consumers -->
+  <g font-size="12" fill="#1f2937">
+    <text x="222" y="235" text-anchor="middle" fill="#6b7280">used by: data engineers</text>
+    <text x="414" y="235" text-anchor="middle" fill="#6b7280">used by: analysts, data science</text>
+    <text x="606" y="235" text-anchor="middle" fill="#6b7280">used by: dashboards, apps</text>
+  </g>
+
+  <!-- quality bar -->
+  <line x1="142" y1="268" x2="686" y2="268" stroke="#10b981" stroke-width="3" marker-end="url(#arrow)"/>
+  <text x="414" y="292" text-anchor="middle" font-size="13" fill="#047857">data quality and business meaning increase →</text>
+  <text x="414" y="310" text-anchor="middle" font-size="12" fill="#6b7280">each layer can be rebuilt from the one before it</text>
+</svg>
